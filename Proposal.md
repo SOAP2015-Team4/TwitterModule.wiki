@@ -2,8 +2,7 @@ CS Members: Nadya Pena, Eric Schmitt, Connor Davis, Kyle Davis, Leanna Stecker
 Journalism Members: Devon Tam, Ashley McKenna, Janelle Fleming
 CSC415 Software Engineering - Team 4 Project Proposal and Specifications
 Due: March 3, 2015
-TWITTER: Till We Integrate This Thing, Eternal Regrets
-PROJECT  T.W.I.T.(Tonight We Infer Toast) #hashbrownfields 
+
 Problem Statement:
 Dr. Caruso expressed some of the challenges involved with moving forward with a remediation and redevelopment of a potentially polluted property. There were several: 
 The lack of knowledge of the chemicals in the soil and the difficulty to clean up
